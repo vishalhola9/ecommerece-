@@ -1,0 +1,21 @@
+[
+  {"id":1,"name":"Running Shoes","price":1500,"category":"Footwear","image":"images/image1.jpg"},
+  {"id":2,"name":"White Sneakers","price":1800,"category":"Footwear","image":"images/image2.jpg"},
+  {"id":3,"name":"Blue T-Shirt","price":700,"category":"Clothing","image":"images/image3.jpg"},
+  {"id":4,"name":"Casual Jeans","price":1200,"category":"Clothing","image":"images/image4.jpg"},
+  {"id":5,"name":"Leather Wallet","price":900,"category":"Accessories","image":"images/image5.jpg"},
+  {"id":6,"name":"Wrist Watch","price":2500,"category":"Accessories","image":"images/image6.jpg"},
+  {"id":7,"name":"Backpack","price":1600,"category":"Bags","image":"images/image7.jpg"},
+  {"id":8,"name":"Sunglasses","price":800,"category":"Accessories","image":"images/image8.jpg"},
+  {"id":9,"name":"Smartphone","price":18000,"category":"Electronics","image":"images/image9.jpg"},
+  {"id":10,"name":"Laptop","price":45000,"category":"Electronics","image":"images/image10.jpg"},
+  {"id":11,"name":"Coffee Mug","price":300,"category":"Home","image":"images/image11.jpg"},
+  {"id":12,"name":"Floor Lamp","price":2200,"category":"Home","image":"images/image12.jpg"},
+  {"id":13,"name":"Yoga Mat","price":700,"category":"Sports","image":"images/image13.jpg"},
+  {"id":14,"name":"Dumbbells","price":1200,"category":"Sports","image":"images/image14.jpg"},
+  {"id":15,"name":"Dress Shirt","price":1400,"category":"Clothing","image":"images/image15.jpg"},
+  {"id":16,"name":"Formal Shoes","price":2200,"category":"Footwear","image":"images/image16.jpg"}
+]
+
+
+

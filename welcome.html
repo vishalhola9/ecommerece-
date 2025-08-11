@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome - LionCart</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+    body {
+        background: linear-gradient(135deg, #ffcc70, #ff6f61);
+        color: white;
+        font-family: 'Segoe UI', sans-serif;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    .welcome-card {
+        background: rgba(0, 0, 0, 0.3);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        animation: fadeIn 1.5s ease-in-out;
+    }
+    .logo {
+        width: 150px;
+        height: auto;
+        margin-bottom: 20px;
+        animation: bounce 2s infinite;
+    }
+    h1 {
+        font-size: 3rem;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+    p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+</style>
+</head>
+<body>
+    <div class="welcome-card">
+        <img src="https://img.freepik.com/free-vector/gradient-lion-logo-template_23-2149402741.jpg" alt="LionCart Logo" class="logo">
+        <h1>LionCart</h1>
+        <p>Shop Bold. Shop Smart.</p>
+        <a href="login.html" class="btn btn-light btn-lg shadow">Get Started</a>
+    </div>
+</body>
+</html>
